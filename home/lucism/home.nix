@@ -51,7 +51,6 @@
     cheese
     prismlauncher
     figma-linux
-    docker-client
     uv
     vscode
     gnome-clocks
@@ -64,17 +63,14 @@
     # tmux
     tmuxifier
     kdePackages.qtstyleplugin-kvantum
-    lazygit
-    yazi
     librewolf
     # bitwarden-desktop
     # redisinsight
     brave
-    spacedrive
     pinta
-    xclicker
-    rpi-imager
     sshs
+    signal-desktop
+    davinci-resolve
   ];
 
   programs.starship = {
@@ -89,6 +85,7 @@
       };
     };
   };
+
 
   # For nixd LSP to recognize what nixpkgs version I use
   nix.nixPath = [ "nixpkgs=${inputs.nixpkgs}" ];

@@ -39,7 +39,7 @@
   time.timeZone = "Pacific/Auckland";
 
   # Select internationalisation properties.
-  i18n.defaultLocale = "en_GB.UTF-8";
+  i18n.defaultLocale = "en_NZ.UTF-8";
 
   i18n.extraLocaleSettings = {
     LC_ADDRESS = "en_NZ.UTF-8";
@@ -153,8 +153,6 @@
     docker_29
     nodejs_22
     python314
-    poetry
-    poetryPlugins.poetry-plugin-shell
     zig
     gcc
     neovim
@@ -168,15 +166,12 @@
     cloudflared
     oh-my-posh
     nil
-    ntfs3g
     unzip # For stylua (nvim)
     tmux
     openssl
     pkg-config
     nginx
-    davinci-resolve
     ffmpeg-full
-    signal-desktop
     sops
     compose2nix
   ];
