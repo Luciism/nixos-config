@@ -156,6 +156,8 @@
     zig
     gcc
     neovim
+    tree-sitter
+    ntfs3g
     git
     go
     ripgrep
