@@ -35,11 +35,17 @@
     options = [ "rw" "nofail" ];
   };
 
-  fileSystems."/mnt/ssd" = {
-    device = "/dev/disk/by-uuid/00E2C1B0E2C1AA6C";
+  fileSystems."/mnt/ssd/shared" = {
+    device = "/dev/disk/by-uuid/0F7A3FBF7A2D6891";
     fsType = "ntfs3";
-    options = [ "uid=1000" "gid=1000" "rw" ]; # Set appropriate options
+    options = [ "uid=1000" "gid=1000" "rw" "nofail" ];
   };
+
+  fileSystems."/mnt/ssd/exclusive" = {
+    device = "/dev/disk/by-uuid/678fb912-6eea-40a5-b0b1-70f412ec7270";
+    fsType = "ext4";
+  };
+
 
   swapDevices = [ ];
 
